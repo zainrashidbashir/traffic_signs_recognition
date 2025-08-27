@@ -1,0 +1,6 @@
+tensorflow==2.16.1
+opencv-python
+numpy==1.24.3
+matplotlib
+scikit-learn
+seaborn
